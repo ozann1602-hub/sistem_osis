@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Selamat datang, {{ user.username }}</h1>
+    <nav>
+        <a href="{{ url_for('members') }}">Anggota</a> |
+        <a href="{{ url_for('activities') }}">Kegiatan</a> |
+        <a href="{{ url_for('announcements') }}">Pengumuman</a> |
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </nav>
+</body>
+</html>
+

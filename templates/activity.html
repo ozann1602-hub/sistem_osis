@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Kegiatan</title>
+</head>
+<body>
+    <h1>Tambah Kegiatan OSIS</h1>
+    <form method="POST">
+        Nama Kegiatan: <input type="text" name="nama_kegiatan" required><br>
+        Tanggal: <input type="text" name="tanggal" placeholder="YYYY-MM-DD" required><br>
+        Deskripsi: <textarea name="deskripsi" required></textarea><br>
+        <input type="submit" value="Simpan">
+    </form>
+    <a href="{{ url_for('activities') }}">Kembali</a>
+</body>
+</html>
+
